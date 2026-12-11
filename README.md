@@ -1,6 +1,6 @@
-# Three-Frame Noise (3FN) Moving Object Detection
+# 3FN: Moving Object Detection Using Three Frames
 
-A minimal Python implementation demonstrating the **Three-Frame Noise (3FN) method** for moving-object detection in video.
+A minimal Python implementation demonstrating the **3FN** for moving-object detection in video.
 
 This repository illustrates how temporal information from three video frames can be used to identify moving objects while suppressing background noise. It is a demonstration of the core method, **not a complete video detection pipeline**.
 
