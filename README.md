@@ -168,6 +168,9 @@ To build a complete video detector:
 
 For efficiency, consider sequential frame reading or a frame buffer instead of reopening and seeking through the video for each triplet.
 
+## Disclaimer
+
+This repository provides a minimal implementation of the 3FN method for research and educational purposes. It is not intended as a validated or production-ready detection system. The software is provided "AS IS", without warranties or conditions of any kind, as specified in the Apache License 2.0.
 
 ## License
 
