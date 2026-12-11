@@ -86,7 +86,7 @@ pip install numpy opencv-python matplotlib
 
 ### 1. Provide your own video
 
-**No test videos are distributed with this repository.** Use a local video, preferably recorded with a stationary camera, and update the example path in `00_3FN_openSource.py`:
+**No test videos are distributed with this repository.** Use a local video, preferably recorded with a stationary camera, and update the example path in `00_3FN.py`:
 
 ```python
 video_path = "path_to_your_video.mp4"
@@ -137,7 +137,7 @@ The middle frame is displayed with red bounding boxes around the detected region
 After editing the video path, run:
 
 ```bash
-python 00_3FN_openSource.py
+python 00_3FN.py
 ```
 
 The example displays the selected frames and the detections on the middle frame.
