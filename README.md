@@ -57,9 +57,9 @@ N = |I_{t-(\delta+1)} - I_{t+(\delta+1)}|
 
 The noise difference is spatially dilated. The two temporal differences are combined and normalized:
 
-[
+$[
 S = \frac{\sqrt{D_1 D_2}}{\operatorname{dilate}(N)+1}
-]
+]$
 
 This emphasizes changes occurring in both comparisons while suppressing responses associated with the estimated noise.
 
